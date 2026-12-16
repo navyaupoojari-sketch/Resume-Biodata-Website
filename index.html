@@ -1,105 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website</title>
+    <title>Home | Navya's Personal Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>My Personal Website</h1>
-    <p>Resume and Bio-data</p>
+<header class="navbar">
+    <a href="index.html" class="logo">Navya's Personal Website</a>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#resume">Resume</a>
-    <a href="#biodata">Bio-data</a>
-</nav>
+<main class="home-container">
+    <section class="hero">
+        <div class="profile-circle">N</div>
+        <p class="welcome">HELLO, I AM</p>
+        <h1>Navya Poojary</h1>
+        <h3>Computer Science and Engineering Student</h3>
 
-<section id="HOME" class="container">
-    <h2>Home</h2>
-    <h3>Hello! I am Navya</h3>
-    <p>Welcome to my personal website.</p>
-    <p>I am a Computer Science Engineering student
-    interested in programming and technology.</p>
-</section>
+        <p class="intro">
+            I am a third-year Computer Science and Engineering student
+            interested in programming, web development and learning new
+            technologies. I enjoy solving problems and working on
+            creative projects.
+        </p>
 
-<section id="resume" class="container">
-    <h2>My Resume</h2>
+        <div class="hero-buttons">
+            <a href="resume.html" class="btn primary-btn">View Resume</a>
+            <a href="biodata.html" class="btn secondary-btn">View Bio-data</a>
+        </div>
+    </section>
 
-    <h3>Career Objective</h3>
-    <p>To improve my technical skills and build a
-    successful career in the IT industry.</p>
+    <section class="info-cards">
+        <div class="card">
+            <h2>Studying</h2>
+            <p>B.E. Computer Science</p>
+            <p>Third Year</p>
+        </div>
 
-    <h3>Educational Qualification</h3>
-    <table>
-        <tr>
-            <th>Course</th>
-            <th>Institution</th>
-            <th>Status</th>
-        </tr>
-        <tr>
-            <td>BE-CSE</td>
-            <td>SMVITM</td>
-            <td>Currently Studying</td>
-        </tr>
-        <tr>
-            <td>PUC</td>
-            <td>VIVEKA PU COLLEGE KOTA</td>
-            <td>Completed</td>
-        </tr>
-        <tr>
-            <td>SSLC</td>
-            <td>BOARD HIGHSCHOOL BRAHMAVARA</td>
-            <td>Completed</td>
-        </tr>
-    </table>
+        <div class="card">
+            <h2>Learning</h2>
+            <p>HTML, CSS, JavaScript, Python</p>
+        </div>
 
-    <h3>Technical Skills</h3>
-    <ul>
-        <li>Python</li>
-        <li>HTML and CSS</li>
-        <li>Java</li>
-        <li>Machine Learning</li>
-    </ul>
-
-    <h3>Projects</h3>
-    <p>Textile Waste Sorting and Reuse Classification.</p>
-
-    <h3>Declaration</h3>
-    <p>I declare that the above information is true.</p>
-</section>
-
-<section id="biodata" class="container">
-    <h2>My Bio-data</h2>
-
-    <table>
-        <tr><th>Details</th><th>Information</th></tr>
-        <tr><td>Name</td><td>Navya</td></tr>
-        <tr><td>Date of Birth</td><td>23/09/2006</td></tr>
-        <tr><td>Gender</td><td>Female</td></tr>
-        <tr><td>Nationality</td><td>Indian</td></tr>
-        <tr><td>Languages</td><td>English, Kannada</td></tr>
-        <tr><td>Address</td><td>Your Address</td></tr>
-        <tr><td>Email</td><td>navyaupoojari@gmail.com</td></tr>
-    </table>
-
-    <h3>Hobbies</h3>
-    <ul>
-        <li>Reading Books</li>
-        <li>Listening to Music</li>
-        <li>Learning New Technologies</li>
-    </ul>
-</section>
+        <div class="card">
+            <h2>My Goals</h2>
+            <p>To gain practical experience and become a skilled software developer.</p>
+        </div>
+    </section>
+</main>
 
 <footer>
-    <p>© 2026 My Personal Website</p>
+    <p>© 2026 Navya's Personal Website</p>
 </footer>
 
 <script src="script.js"></script>
 </body>
 </html>
+```

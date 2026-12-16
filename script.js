@@ -1,22 +1,23 @@
+// Welcome message
+document.addEventListener("DOMContentLoaded", function () {
+    console.log("Welcome to Navya's Personal Website!");
 
-// Welcome message when the website loads
-window.addEventListener("DOMContentLoaded", function() {
-    console.log("Welcome to My Personal Website!");
-
-    // Display current year in footer
+    // Automatically display current year
     const footer = document.querySelector("footer");
 
     if (footer) {
-        const year = new Date().getFullYear();
-        footer.innerHTML += "<p>Website created using HTML, CSS and JavaScript | " + year + "</p>";
+        footer.innerHTML =
+            "<p>© " + new Date().getFullYear() +
+            " Navya's Personal Website</p>";
     }
-});
 
-// Display a message when a navigation link is clicked
-const links = document.querySelectorAll("nav a");
+    // Navigation link message
+    const links = document.querySelectorAll("nav a");
 
-links.forEach(function(link) {
-    link.addEventListener("click", function() {
-        console.log("Opening: " + link.textContent);
+    links.forEach(function (link) {
+        link.addEventListener("click", function () {
+            console.log("Opening: " + link.textContent);
+        });
     });
 });
+```
